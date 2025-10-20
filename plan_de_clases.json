@@ -1,0 +1,6 @@
+{"_id":{"$oid":"68f663456a6a5bed5320ddab"},"nombre":"Plan Básico","descripcion":"Incluye materiales básicos","numero_de_clases_mes":8,"precio_mensualidad":100000,"estudiantes":[{"nombre":"Camilo","apellido":"Martínez"},{"nombre":"Ana","apellido":"Quintero"}]}
+{"_id":{"$oid":"68f663456a6a5bed5320ddac"},"nombre":"Plan Intermedio","descripcion":"Materiales y asesoría extendida","numero_de_clases_mes":12,"precio_mensualidad":135000}
+{"_id":{"$oid":"68f663456a6a5bed5320ddad"},"nombre":"Plan Avanzado","descripcion":"Materiales premium + clases intensivas","numero_de_clases_mes":20,"precio_mensualidad":210000}
+{"_id":{"$oid":"68f663456a6a5bed5320ddae"},"nombre":"Plan Mini","descripcion":"Para niños","numero_de_clases_mes":4,"precio_mensualidad":55000}
+{"_id":{"$oid":"68f663456a6a5bed5320ddaf"},"nombre":"Plan Pintura Libre","descripcion":"A tu ritmo","numero_de_clases_mes":6,"precio_mensualidad":70000}
+{"_id":{"$oid":"68f663456a6a5bed5320ddb0"},"nombre":"Plan Intensivo","descripcion":"Clases todos los días","numero_de_clases_mes":30,"precio_mensualidad":420000}

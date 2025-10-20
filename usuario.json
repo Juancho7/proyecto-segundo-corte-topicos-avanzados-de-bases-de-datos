@@ -1,0 +1,6 @@
+{"_id":{"$oid":"68f6626d6a6a5bed5320dda5"},"nombre":"Andrea","apellido":"Sánchez","correo_electronico":"andrea@academia.com","contrasena":"admin123","rol_id":{"$oid":"68f6604f6a6a5bed5320dda2"}}
+{"_id":{"$oid":"68f6626d6a6a5bed5320dda6"},"nombre":"Pedro","apellido":"Diaz","correo_electronico":"pedro@academia.com","contrasena":"doc123","rol_id":{"$oid":"68f6604f6a6a5bed5320dda3"}}
+{"_id":{"$oid":"68f6626d6a6a5bed5320dda7"},"nombre":"Sara","apellido":"Lopez","correo_electronico":"sara@academia.com","contrasena":"doc123","rol_id":{"$oid":"68f6604f6a6a5bed5320dda3"}}
+{"_id":{"$oid":"68f6626d6a6a5bed5320dda8"},"nombre":"Camilo","apellido":"Torres","correo_electronico":"camilo@academia.com","contrasena":"admin123","rol_id":{"$oid":"68f6604f6a6a5bed5320dda2"}}
+{"_id":{"$oid":"68f6626d6a6a5bed5320dda9"},"nombre":"Test","apellido":"Perfil","correo_electronico":"test@academia.com","contrasena":"inv123","rol_id":{"$oid":"68f6604f6a6a5bed5320dda4"}}
+{"_id":{"$oid":"68f6626d6a6a5bed5320ddaa"},"nombre":"José","apellido":"García","correo_electronico":"jose@academia.com","contrasena":"inv123","rol_id":{"$oid":"68f6604f6a6a5bed5320dda4"}}
